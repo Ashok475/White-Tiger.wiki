@@ -22,6 +22,7 @@ From Wikipedia, the free encyclopedia
 
 
 <h3>A captive white tiger in Birmingham, United Kingdom</h3>
+<img src="https://www.thehitavada.com/Encyc/2020/1/9/2_11_52_19_Forest-Deptt-mulls-reintroducing-white-tiger-into-wild_1_H@@IGHT_487_W@@IDTH_649.jpg"></img>
 
 
 Because of the extreme rarity of the white tiger allele in the wild, the breeding pool was limited to the small number of white tigers in captivity. According to Kailash Sankhala, the last white tiger ever seen in the wild was shot in 1958.[14][28][29] Today there is a large number of white tigers in captivity. A white Amur tiger may have been born at Center Hill and has given rise to a strain of white Amur tigers. A man named Robert Baudy realized that his tigers had white genes when a tiger he sold to Marwell Zoo in England developed white spots, and bred them accordingly.[30] The Lowry Park Zoo in Tampa Bay had four of these white Amur tigers, descended from Robert Baudy's stock.
@@ -46,7 +47,7 @@ To better preserve genetic diversity and avoid genetic defects, the Association 
 <h2>In popular culture</h2>
 
 <h3>A white tiger in Tobu Zoo</h3>
-
+<img src="https://i.pinimg.com/originals/14/bb/75/14bb757cdc562344bb98f9ca346b5f62.jpg"></img>
 
 White tigers appear frequently in literature, video games, television, and comic books. Such examples include the Swedish rock band Kent, which featured a white tiger on the cover of their best-selling album Vapen & ammunition in 2002. This was a tribute to the band's home town Eskilstuna, as the local zoo in town had white tigers from the Hawthorn Circus as its main attraction. The white tiger has also been featured in the video for the song "Human" by the popular American synth-rock band The Killers. White Tiger is also the name of an American glam metal band from the 1980s. In the live action version of Disney's 101 Dalmatians, Cruella de Vil kills a white tiger for its fur. Seto Bagh (or 'White Tiger' in English) is a Nepali language novel by Diamond Shumsher Rana about an encounter with a white tiger. Aravind Adiga's novel The White Tiger won the Man Booker Prize in 2008.[35] The central character and narrator refers to himself as "The White Tiger". It was a nickname given to him as a child to denote that he was unique in the "jungle" (his hometown), that he was smarter than the others. White Tigers is also the name of a Czech hockey team, that competes in the Czech Extraliga.
 
@@ -55,9 +56,6 @@ White tigers appear frequently in literature, video games, television, and comic
 **Kylie Chan's Dark Heavens series incorporates the four winds of Chinese mythology – including The White Tiger. In Hayate the Combat Butler, Tama, Nagi Sanzenin's pet tiger, is a white tiger. In Colleen Houck's series beginning with the novel Tiger's Curse, one of the main characters, Ren, is shown as a white tiger. In 2013, a white tiger used for an election campaign in Lahore, Pakistan, died of dehydration.[36] A white tiger named Mantecore was used as part of Siegfried & Roy's Siegfried & Roy at the Mirage Resort and Casino magical show. In 2014, Mantecore died at the age of 17 due to illness.**
 
 he Simpsons episode "$pringfield" had parodies of Siegfried and Roy named Gunter and Ernst, with their own white tiger named Anastasia. Not as tame as Mantecore was, Anastasia turns on Gunter and Ernst and attacks them.
-
-![14bb757cdc562344bb98f9ca346b5f62](https://user-images.githubusercontent.com/87357133/125440459-31344e52-7737-4ca2-a8b1-0660089ecf4b.jpg)
-
 
 
 
