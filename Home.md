@@ -4,7 +4,7 @@
 # White tiger
 
 
-<strong>White tiger
+White tiger
 From Wikipedia, the free encyclopedia
 1. Contents
 1. Variation
@@ -12,8 +12,8 @@ From Wikipedia, the free encyclopedia
 1. Genetics
 1. Defects
 1. Inbreeding and outcrossing
-<!--வெள்ளைப்புலி-->
-1. In popular culture</strong> 
+
+1. In popular culture
 
 
 
